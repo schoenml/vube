@@ -1,8 +1,8 @@
 @echo off
 rem PART THREE, 15 December 2026: the pages from the PDFs downloaded since 12 December,
 rem and from the Internet Archive and HathiTrust. Written by Claude for the owner to run on HOME.
-rem   pdf_09  Flash: 1,906 pages cropped from the owner's ProQuest PDFs: 1,370 the pages wanted,
-rem           and 536 the rest of the 227 PDFs that hold pdf_06's and pdf_08's articles, sent whole
+rem   pdf_09  Flash: 1,950 pages cropped from the owner's ProQuest PDFs: 1,370 the pages wanted,
+rem           and 580 the rest of the 245 PDFs that hold pdf_06's and pdf_08's articles, sent whole
 rem   pdf_10  Flash: 33 pages, 28 of the London Review (Internet Archive), 5 of the
 rem           Westminster Review, June 1840 (HathiTrust)
 rem Each list is checked first (a dry run: nothing is sent); then it waits for a key
