@@ -11,6 +11,8 @@ rem It is checked first (a dry run: nothing is sent); then it waits for a key be
 rem sending. Archivault asks for its password at the sending.
 rem Close the window at any pause to stop; nothing after that point is done.
 cd /d "%~dp0"
+rem Python 3.10, which has boto3 (on 21 December the plain "python" was 3.12, without it).
+set PY="C:\Users\schoenml\AppData\Local\Programs\Python\Python310\python.exe"
 
 set BUCKET=vubp-image-mls-825428742173-us-east-1-an
 set WORK=C:\Users\schoenml\Documents\pages_to_send_21_December_2026
@@ -30,11 +32,11 @@ echo Uploaded.
 
 echo.
 echo === 3. pdf_11: Flash (checking; nothing is sent) ===
-python submit_key_list.py --keys-file pdf_11_keys.txt --title pdf_11 %COMMON% --ledger submitted_jobs_pdf11.jsonl --transcription-model gemini-3.8-flash --transcription-instructions "%INSTR%" --dry-run
+%PY% submit_key_list.py --keys-file pdf_11_keys.txt --title pdf_11 %COMMON% --ledger submitted_jobs_pdf11.jsonl --transcription-model gemini-3.8-flash --transcription-instructions "%INSTR%" --dry-run
 if errorlevel 1 goto :stopped
 echo Press a key to SEND pdf_11, or close this window to stop.
 pause >nul
-python submit_key_list.py --keys-file pdf_11_keys.txt --title pdf_11 %COMMON% --ledger submitted_jobs_pdf11.jsonl --transcription-model gemini-3.8-flash --transcription-instructions "%INSTR%"
+%PY% submit_key_list.py --keys-file pdf_11_keys.txt --title pdf_11 %COMMON% --ledger submitted_jobs_pdf11.jsonl --transcription-model gemini-3.8-flash --transcription-instructions "%INSTR%"
 if errorlevel 1 goto :stopped
 
 echo.
