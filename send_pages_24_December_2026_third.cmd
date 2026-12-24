@@ -1,7 +1,7 @@
 @echo off
 rem PART THREE, 24 December 2026: pdf_15. Written by Claude for the owner to run on HOME.
 rem   pdf_15  Flash: 626 pages (about 9 dollars)
-rem           Eight numbers of seven journals that ProQuest shows with another number's
+rem           Eight numbers of six journals that ProQuest shows with another number's
 rem           pictures, whole, from the Internet Archive: Monthly Magazine, August 1816 and
 rem           February 1824; Theatrical Inquisitor, June 1815; British Critic, January 1815;
 rem           Le Beau Monde and Monthly Register, April 1809; Literary Gazette, 12 November
