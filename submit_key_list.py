@@ -29,6 +29,7 @@ Example:
 import os
 import sys
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 
 import boto3
 from botocore.exceptions import BotoCoreError, ClientError
@@ -69,11 +70,17 @@ def check_keys(keys, bucket, profile, ledger):
 
     session = boto3.Session(profile_name=profile) if profile else boto3.Session()
     s3 = session.client("s3")
-    for key in sorted(seen_keys):
+
+    def missing(key):
         try:
             s3.head_object(Bucket=bucket, Key=key)
         except (BotoCoreError, ClientError) as e:
-            problems.append(f"not found in the bucket ({e.__class__.__name__}): {key}")
+            return f"not found in the bucket ({e.__class__.__name__}): {key}"
+        return None
+
+    # Ten at a time (boto3's own number of connections): a list may hold ten thousand keys.
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        problems.extend(line for line in pool.map(missing, sorted(seen_keys)) if line)
     return problems
 
 
