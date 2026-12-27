@@ -1,5 +1,5 @@
 @echo off
-rem Collects what has finished of pdf_23 and col_05 (27 December 2026) into vube\output.
+rem Collects what has finished of pdf_23, pdf_24 and col_05 (27 December 2026) into vube\output.
 rem Safe to run as often as wanted: a job still being read is left for the next time.
 rem Archivault asks for its password.
 cd /d "%~dp0"
@@ -8,6 +8,7 @@ set PY="C:\Users\schoenml\AppData\Local\Programs\Python\Python310\python.exe"
 set COMMON=--out-dir output --email mark.schoenfield@vanderbilt.edu
 
 %PY% collect_jobs.py --ledger submitted_jobs_pdf23.jsonl %COMMON%
+%PY% collect_jobs.py --ledger submitted_jobs_pdf24.jsonl %COMMON%
 %PY% collect_jobs.py --ledger submitted_jobs_col05.jsonl %COMMON%
 echo.
 echo Tell Claude what this says. This window stays open until you press a key.
