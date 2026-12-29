@@ -1,6 +1,6 @@
 @echo off
 rem PART THREE, 28 December 2026: pdf_32, 4 pages of 3 articles (a few cents). Written by Claude for the owner, on HOME.
-rem   La Belle Assemblee: contents of February 1806 (Internet Archive), cover of January 1825. New Sporting Magazine, April 1833, contents, which failed in pdf_32.
+rem   La Belle Assemblee: contents of February 1806 (Internet Archive), cover of January 1825. New Sporting Magazine, April 1833, contents, which failed in pdf_31.
 rem It is checked first (nothing is sent), then waits for a key. Archivault asks for its password.
 cd /d "%~dp0"
 set PY="C:\Users\schoenml\AppData\Local\Programs\Python\Python310\python.exe"
