@@ -1,5 +1,5 @@
 @echo off
-rem PART THREE, 29 December 2026: pdf_38, 151 pages of 78 articles (about $2). Written by Claude for the owner, on HOME.
+rem PART THREE, 29 December 2026: pdf_38, 155 pages of 82 articles (about $2). Written by Claude for the owner, on HOME.
 rem   Pages ProQuest lacks, from the Internet Archive, and pp. 570-571 of 8657701 from HathiTrust.
 rem It is checked first (nothing is sent), then waits for a key. Archivault asks for its password.
 cd /d "%~dp0"
