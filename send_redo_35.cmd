@@ -1,5 +1,5 @@
 @echo off
-rem PART THREE, 1 January 2027: redo_35, 4711 pictures: 1160 pages read out of order, each whole
+rem PART THREE, 1 January 2027: redo_35, 4717 pictures: 1162 pages read out of order, each whole
 rem and cut into its columns. About $71. It goes in several jobs. Written by Claude, on HOME.
 rem Checked first (nothing is sent), then waits for a key. Archivault asks for its password. If it stops
 rem after a part has gone, do not run it again: tell Claude.
