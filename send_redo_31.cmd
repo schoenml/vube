@@ -1,5 +1,5 @@
 @echo off
-rem PART THREE, 1 January 2027: redo_31, one batch of 378 pictures: Old England from the Burney prints, whole and by
+rem PART THREE, 1 January 2027: redo_31, one batch of 399 pictures: Old England from the Burney prints, whole and by
 rem columns, and three other pages. About $6. Written by Claude, on HOME.
 rem Checked first (nothing is sent), then waits for a key. Archivault asks for its password. If it stops
 rem after a part has gone, do not run it again: tell Claude.
